@@ -1,0 +1,129 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+
+  background-color: #f4f6f8;
+}
+header {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+main {
+  max-width: 37.5rem;
+  margin: 0 auto;
+}
+h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+  color: #1f2937;
+}
+
+.buscador {
+  display: flex;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+.buscador input {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  font-size: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 0.5rem;
+  background-color: #ffffff;
+  box-sizing: border-box;
+  transition: border-color 0.2s ease;
+}
+.buscador input:focus {
+  outline: none;
+  border-color: #2564eb4e;
+}
+.btn {
+  padding: 0.75rem 1.25rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+.btn:hover {
+  background-color: #1d4ed8;
+}
+.btn:active {
+  transform: scale(0.98);
+}
+.clima {
+  margin-top: 2rem;
+  padding: 2rem;
+  background-color: #ffffff;
+  border-radius: 1rem;
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.08);
+}
+.clima-principal {
+  text-align: center;
+}
+#temperatura {
+  font-size: 4rem;
+  font-weight: 700;
+  margin: 1rem 0 0.5rem;
+}
+#descripcion {
+  font-size: 1.25rem;
+  margin: 0;
+}
+#icono-clima {
+  width: 7rem;
+  height: 7rem;
+  object-fit: contain;
+  margin: 0.5rem 0;
+}
+.datos-clima {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+.datos-clima div {
+  flex: 1;
+  text-align: center;
+  padding: 1rem;
+  background-color: #f8f9fa;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+}
+.datos-clima span {
+  font-size: 0.9rem;
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #6b7280;
+}
+.datos-clima p {
+  margin: 0;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1f2937;
+}
+#nombre-ciudad {
+  font-size: 1.5rem;
+  font-weight: 600;
+  margin: 0;
+  color: #374151;
+}
+
+@media (max-width: 40rem) {
+  .buscador {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .buscador input {
+    width: 100%;
+  }
+
+  .datos-clima {
+    flex-direction: column;
+  }
+}

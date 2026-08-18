@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="./css/styles.css" />
+    <title>Clima</title>
+  </head>
+  <body>
+    <header>
+      <h1>App del Clima</h1>
+    </header>
+    <main>
+      <section class="buscador">
+        <input type="text" id="ciudad" placeholder=" Ejemplo: Buenos Aires" />
+        <button class="btn" id="buscar">Buscar</button>
+      </section>
+      <section class="clima">
+        <div class="clima-principal">
+          <h2 id="nombre-ciudad"></h2>
+          <p id="temperatura">--°C</p>
+          <p id="descripcion"></p>
+          <img src="" alt="Icono de clima" id="icono-clima" />
+        </div>
+
+        <div class="datos-clima">
+          <div class="humedad">
+            <span>Humedad</span>
+            <p id="humedad"></p>
+          </div>
+
+          <div class="viento">
+            <span>Viento</span>
+            <p id="viento"></p>
+          </div>
+          <div class="sensacion-termica">
+            <span>Sensación térmica</span>
+            <p id="sensacion-termica"></p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <script src="./js/app.js"></script>
+  </body>
+</html>
